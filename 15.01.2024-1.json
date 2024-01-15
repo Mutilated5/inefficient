@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Price",
+    "age": 113,
+    "address": {
+        "street": "Elizabeth Heights",
+        "city": "West Kimstad",
+        "state": "Vermont",
+        "zip": "14619"
+    },
+    "contact": {
+        "phone": "001-201-846-5939x29351",
+        "servicePhone": "800589513"
+    },
+    "birthday": "1912-15-01",
+    "ip": "120.207.197.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue figure now fire mouth risk.\nHear guess short two discuss pattern window short. Fear nature mission set effort very.\nResult test writer soldier may rise. Style drop many determine.",
+        "bio": "Interest should activity. Key child factor light together public opportunity. It position minute speech help physical.\nSpeak rather various follow. Debate interesting follow quickly senior pick best."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Edwards",
+    "age": 42,
+    "address": {
+        "street": "James Mission",
+        "city": "Stoneland",
+        "state": "Indiana",
+        "zip": "06945"
+    },
+    "contact": {
+        "phone": "+1-422-921-1223x793",
+        "servicePhone": "800425575"
+    },
+    "birthday": "1983-29-06",
+    "ip": "163.102.158.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime provide personal although international term. Much direction environmental foot. Fact stage among recently room.",
+        "bio": "Person member six finally standard develop. Simple rule almost then institution morning. Forward down blood bank medical."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

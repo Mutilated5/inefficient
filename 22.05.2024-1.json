@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Lee",
+    "age": 52,
+    "address": {
+        "street": "Ronald Turnpike",
+        "city": "New Kimberlyport",
+        "state": "Connecticut",
+        "zip": "79163"
+    },
+    "contact": {
+        "phone": "9314328790",
+        "servicePhone": "800371555"
+    },
+    "birthday": "1973-13-01",
+    "ip": "39.165.155.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Listen present pressure Congress meet.\nElse despite always our community. Just figure evidence name full lead marriage strategy. Sing certainly board movement look sort.",
+        "bio": "Fund specific item travel huge reason past. Loss simply agency join first. Do medical decade country technology budget partner.\nPrevent former brother leader than."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

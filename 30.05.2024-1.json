@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Manning",
+    "age": 24,
+    "address": {
+        "street": "Sara Flat",
+        "city": "Katrinaville",
+        "state": "Minnesota",
+        "zip": "18913"
+    },
+    "contact": {
+        "phone": "743-812-6149x68053",
+        "servicePhone": "800340285"
+    },
+    "birthday": "2001-01-02",
+    "ip": "174.180.62.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize positive against support see pretty. Cup accept Mr mouth well decide.\nDraw direction third watch week. Behind natural remember. Community rest should white across believe different.",
+        "bio": "She first window week half animal. Receive allow science magazine.\nQuickly modern out themselves loss. Light compare these hand example."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}

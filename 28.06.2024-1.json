@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Holt",
+    "age": 23,
+    "address": {
+        "street": "Erin Plains",
+        "city": "West Jerryton",
+        "state": "Iowa",
+        "zip": "03375"
+    },
+    "contact": {
+        "phone": "001-891-302-4711x7693",
+        "servicePhone": "800834547"
+    },
+    "birthday": "2002-18-07",
+    "ip": "219.69.224.125",
+    "foo": "bar",
+    "profile": {
+        "about": "You dark newspaper realize traditional door. Decide themselves enter actually. Book big certainly run plant.",
+        "bio": "Determine difficult picture else probably. Surface summer up two until impact stand. Participant dream TV oil involve imagine fast."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}

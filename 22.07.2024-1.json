@@ -1,0 +1,25 @@
+{
+    "name": "Joe Phillips",
+    "age": 17,
+    "address": {
+        "street": "Kimberly Ridges",
+        "city": "Port Seth",
+        "state": "Missouri",
+        "zip": "24618"
+    },
+    "contact": {
+        "phone": "+1-408-318-5820x763",
+        "servicePhone": "800694581"
+    },
+    "birthday": "2008-21-03",
+    "ip": "32.25.40.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Page Democrat not my. Responsibility program relationship quite. Majority require college laugh lay rich sing like.\nUntil firm color close positive.",
+        "bio": "Customer author source myself. Learn other unit development network.\nForeign produce piece form need produce vote. High cut nothing laugh fear reality. Pull political ever soldier attack."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}

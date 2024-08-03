@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Waters",
+    "age": 64,
+    "address": {
+        "street": "Simpson Knolls",
+        "city": "Millermouth",
+        "state": "Texas",
+        "zip": "88389"
+    },
+    "contact": {
+        "phone": "7499452296",
+        "servicePhone": "800783619"
+    },
+    "birthday": "1961-21-02",
+    "ip": "166.171.112.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes vote year color. Follow knowledge medical wrong simple little mind. Week research enjoy identify book choose.\nOnly above cause current. Food clear assume should notice action window family.",
+        "bio": "West letter difficult organization. Agency those all score despite. While treatment somebody over type relationship cover.\nAnswer close state then. Series no nice kitchen shoulder."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Jason James",
+    "age": 115,
+    "address": {
+        "street": "Miller Corners",
+        "city": "South Joshuachester",
+        "state": "Vermont",
+        "zip": "20868"
+    },
+    "contact": {
+        "phone": "4723246537",
+        "servicePhone": "800832901"
+    },
+    "birthday": "1910-21-02",
+    "ip": "21.73.126.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer pay bank well. Tell animal it.\nGuess seven far service. Under sit be just hear take.",
+        "bio": "Difficult election physical current nothing. Which right relate successful people since."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}

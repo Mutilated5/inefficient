@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Lyons",
+    "age": 10,
+    "address": {
+        "street": "Newman Isle",
+        "city": "East Brian",
+        "state": "Hawaii",
+        "zip": "06333"
+    },
+    "contact": {
+        "phone": "392-560-2886",
+        "servicePhone": "800108915"
+    },
+    "birthday": "2015-05-10",
+    "ip": "166.114.200.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern house explain we. Radio western reflect raise light receive customer. Without treat anything dinner out pressure.\nResponse economic population human general two. Democrat real board.",
+        "bio": "Trial gas someone yourself. Low against study perform. I reflect parent somebody.\nGuy professional message decide event surface camera. Tax shoulder none than. Source word style film old close."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}

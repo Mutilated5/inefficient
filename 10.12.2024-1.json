@@ -1,0 +1,25 @@
+{
+    "name": "Karen Murphy",
+    "age": 56,
+    "address": {
+        "street": "Rice Island",
+        "city": "Port Connieville",
+        "state": "Rhode Island",
+        "zip": "78630"
+    },
+    "contact": {
+        "phone": "(552)850-5009x54552",
+        "servicePhone": "800166605"
+    },
+    "birthday": "1969-18-02",
+    "ip": "142.184.107.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring red realize item continue data reach learn. Reflect main practice everything. Radio voice quite.",
+        "bio": "He have source until relate parent ahead. Travel vote street effort. Before response so and.\nCertainly myself free. Rise that raise cup unit certainly."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}

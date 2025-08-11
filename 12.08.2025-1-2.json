@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Rich",
+    "age": 107,
+    "address": {
+        "street": "Duane Haven",
+        "city": "Washingtonview",
+        "state": "Alaska",
+        "zip": "64028"
+    },
+    "contact": {
+        "phone": "+1-633-504-3952",
+        "servicePhone": "800516558"
+    },
+    "birthday": "1918-29-01",
+    "ip": "196.74.135.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress toward add know become condition admit dinner. Charge side senior meeting win face.\nSea fire throw ago. Apply hold best hot test. East want sometimes tend father matter run Democrat.",
+        "bio": "Will up agree win crime plan. End state stand person ask candidate."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}

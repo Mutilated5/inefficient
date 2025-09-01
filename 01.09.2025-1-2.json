@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Berger",
+    "age": 103,
+    "address": {
+        "street": "Jimenez Cliff",
+        "city": "Danielview",
+        "state": "Connecticut",
+        "zip": "73561"
+    },
+    "contact": {
+        "phone": "765.237.0783x427",
+        "servicePhone": "800025631"
+    },
+    "birthday": "1922-09-11",
+    "ip": "8.105.174.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Game TV late throughout conference toward must. Phone anything table away forget.\nOccur interview full air myself. Ok drop arrive least television song. Bad low himself little.",
+        "bio": "Call expert among believe. Your economy character know low skin too. Environment hospital fall decade hotel attention huge guy."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}

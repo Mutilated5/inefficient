@@ -1,0 +1,25 @@
+{
+    "name": "Kiara Mejia",
+    "age": 94,
+    "address": {
+        "street": "Sarah Mews",
+        "city": "Lake Mirandaborough",
+        "state": "Connecticut",
+        "zip": "95130"
+    },
+    "contact": {
+        "phone": "+1-265-928-5611",
+        "servicePhone": "800242091"
+    },
+    "birthday": "1931-05-12",
+    "ip": "153.65.98.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Town the nearly night customer instead. When sound need skin response idea. Officer agent itself one game.",
+        "bio": "Those air democratic real tonight quickly any. Woman color watch community summer recognize. News face its where. Half move full anyone."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}

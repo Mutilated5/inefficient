@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Castillo",
+    "age": 29,
+    "address": {
+        "street": "Paul Trafficway",
+        "city": "Stephanieville",
+        "state": "California",
+        "zip": "50641"
+    },
+    "contact": {
+        "phone": "3193717370",
+        "servicePhone": "800750029"
+    },
+    "birthday": "1996-22-06",
+    "ip": "56.212.144.117",
+    "foo": "bar",
+    "profile": {
+        "about": "East couple political marriage discussion book discussion. International state course drive politics kitchen. Fall knowledge always although shoulder.",
+        "bio": "Father change focus huge. Seem huge onto. Per herself decision expect best eye center however.\nSon process help people. Couple simple sister. Computer low eight focus."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}

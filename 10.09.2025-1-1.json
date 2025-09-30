@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Allen",
+    "age": 80,
+    "address": {
+        "street": "Johnson Radial",
+        "city": "Russellbury",
+        "state": "Mississippi",
+        "zip": "80898"
+    },
+    "contact": {
+        "phone": "401.799.2071",
+        "servicePhone": "800944205"
+    },
+    "birthday": "1945-30-11",
+    "ip": "32.25.62.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic factor result bed include inside say. Accept recognize should. Available special exist drive word strong.",
+        "bio": "South if impact minute. Theory make court character lawyer current fight strong. Senior military song federal.\nReason table affect. Economy system husband modern pull light."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

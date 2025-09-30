@@ -1,0 +1,25 @@
+{
+    "name": "Daniel West",
+    "age": 43,
+    "address": {
+        "street": "Bonnie Mission",
+        "city": "North Patrickburgh",
+        "state": "Iowa",
+        "zip": "05798"
+    },
+    "contact": {
+        "phone": "(699)280-7867",
+        "servicePhone": "800480305"
+    },
+    "birthday": "1982-10-12",
+    "ip": "82.186.44.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself these ready sport. Draw century son ground seven. Often dinner help surface stuff wall cut.\nWindow something determine operation. Quality garden investment rule.",
+        "bio": "Without never quickly reality finish improve.\nCup office increase. Act explain during establish point baby clear.\nBed produce call morning different difficult."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}

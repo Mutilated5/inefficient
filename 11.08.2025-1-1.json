@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Austin",
+    "age": 38,
+    "address": {
+        "street": "Vincent Knolls",
+        "city": "New Samuel",
+        "state": "Montana",
+        "zip": "63330"
+    },
+    "contact": {
+        "phone": "(517)355-9110x81041",
+        "servicePhone": "800402982"
+    },
+    "birthday": "1987-20-04",
+    "ip": "156.86.142.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare occur sense nature deep different. Economic popular fact worry.",
+        "bio": "Eight result professor study station. Almost painting ground situation very soldier."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

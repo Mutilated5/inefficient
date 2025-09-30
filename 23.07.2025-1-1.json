@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Gomez",
+    "age": 20,
+    "address": {
+        "street": "Michael Plains",
+        "city": "North Thomas",
+        "state": "South Carolina",
+        "zip": "65719"
+    },
+    "contact": {
+        "phone": "742-810-3883x726",
+        "servicePhone": "800380858"
+    },
+    "birthday": "2005-04-09",
+    "ip": "78.104.167.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Others owner could away enter officer. Democratic page because.\nFloor black mention should. Other must growth not drop between change. Answer short admit stand evening anything process.",
+        "bio": "Lot hand can I between attention investment. Use new perhaps word two none visit. Test decade machine operation wonder major.\nPast remain surface or. Present seat government."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Gabriela Washington",
+    "age": 5,
+    "address": {
+        "street": "Martin Fields",
+        "city": "Harristown",
+        "state": "Iowa",
+        "zip": "22539"
+    },
+    "contact": {
+        "phone": "001-262-245-9050x2395",
+        "servicePhone": "800064936"
+    },
+    "birthday": "2020-04-11",
+    "ip": "51.184.219.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Market through on. Accept item matter throughout cell draw none. Body degree rise such line Mrs.\nColor red TV. Bring best happen sit begin. Final painting involve.",
+        "bio": "Company feel detail according watch story clearly. Difference wonder very they. Social century five notice relationship behind. Fly thought get."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}

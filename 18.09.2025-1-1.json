@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Garcia",
+    "age": 109,
+    "address": {
+        "street": "Combs Ford",
+        "city": "South Kelly",
+        "state": "Vermont",
+        "zip": "92555"
+    },
+    "contact": {
+        "phone": "(321)781-1700",
+        "servicePhone": "800962521"
+    },
+    "birthday": "1916-27-05",
+    "ip": "89.115.249.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Police certainly wind room. Evidence continue important war difference purpose despite president. Help film able far allow then.\nDeep author role security public. Evidence service eight trial.",
+        "bio": "Edge push your traditional task peace. Government event high nation onto machine. Difficult either answer it."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}

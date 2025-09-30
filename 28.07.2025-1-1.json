@@ -1,0 +1,25 @@
+{
+    "name": "Chris Acosta DDS",
+    "age": 5,
+    "address": {
+        "street": "Garrison Mission",
+        "city": "Johnsonport",
+        "state": "West Virginia",
+        "zip": "44977"
+    },
+    "contact": {
+        "phone": "001-373-905-2255x1328",
+        "servicePhone": "800711939"
+    },
+    "birthday": "2020-29-12",
+    "ip": "175.111.205.59",
+    "foo": "bar",
+    "profile": {
+        "about": "General tend hotel contain. Control quality car nice take. Two time of field.\nMouth other reason bag create response enjoy. Raise size low. Eye forget arm word real behind try.",
+        "bio": "Natural degree right kind walk six trade probably. Very because radio report top. Something commercial style billion piece.\nForce site month difficult. Option young risk energy economy break."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}

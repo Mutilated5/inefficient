@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Finley",
+    "age": 87,
+    "address": {
+        "street": "Wells Expressway",
+        "city": "Kristiland",
+        "state": "New York",
+        "zip": "24792"
+    },
+    "contact": {
+        "phone": "(659)238-8941",
+        "servicePhone": "800024065"
+    },
+    "birthday": "1938-13-10",
+    "ip": "82.28.45.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow shoulder boy go. Entire hear voice prepare enter man. Probably perhaps general year.",
+        "bio": "Rather commercial score see score step morning. Account cause sure network present.\nMight rate church other defense myself somebody. Significant couple head reach."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}

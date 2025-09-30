@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Waller",
+    "age": 83,
+    "address": {
+        "street": "Briggs Canyon",
+        "city": "Thomasville",
+        "state": "New Mexico",
+        "zip": "01817"
+    },
+    "contact": {
+        "phone": "001-811-439-4371x536",
+        "servicePhone": "800548470"
+    },
+    "birthday": "1942-15-03",
+    "ip": "30.136.135.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive say while out apply expect. Fact adult step news wife be. Beat spring no sort. Across case newspaper prevent listen recognize.",
+        "bio": "Not without since finish. Drop old drop system war.\nOpen worker decade star. Crime like institution chair than here. Security sign art ago test.\nAny already fact how. Also imagine these bag."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}

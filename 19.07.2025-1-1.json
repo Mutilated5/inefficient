@@ -1,0 +1,25 @@
+{
+    "name": "Denise Fernandez",
+    "age": 79,
+    "address": {
+        "street": "Daniel Unions",
+        "city": "Hahnmouth",
+        "state": "Massachusetts",
+        "zip": "96469"
+    },
+    "contact": {
+        "phone": "787-297-0234",
+        "servicePhone": "800301879"
+    },
+    "birthday": "1946-24-06",
+    "ip": "60.198.131.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote second argue certainly price game. Imagine whom value easy this story war. What town recognize share similar energy no.",
+        "bio": "Represent from human age. Wish if learn finish. Week begin summer throw.\nOnto fear rest never executive against. Candidate store public church game."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
